@@ -136,10 +136,10 @@ test.describe('người mới', () => {
   test.use({ storageState: { cookies: [], origins: [] }, extraHTTPHeaders: {} })
   test('nhập tên một lần, được nhớ, đổi được, không điều khiển mô phỏng của người khác', async ({ page, request }) => {
     await page.goto('/events/campus_devfest_lab')
-    await expect(page.getByRole('button', { name: 'Vào EventLab' })).toBeDisabled()
+    await expect(page.getByRole('button', { name: 'Vào Event Labs' })).toBeDisabled()
     await page.screenshot(shot('name'))
     await page.getByLabel('Tên của bạn').fill('Thầy Nam')
-    await page.getByRole('button', { name: 'Vào EventLab' }).click()
+    await page.getByRole('button', { name: 'Vào Event Labs' }).click()
     await expect(page.getByRole('button', { name: 'Bắt đầu mô phỏng' })).toBeVisible()
     await page.reload()
     await expect(page.getByRole('button', { name: /Thầy Nam/ })).toBeVisible()

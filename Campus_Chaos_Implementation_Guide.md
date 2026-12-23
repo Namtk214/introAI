@@ -1,4 +1,4 @@
-# Campus Chaos Simulator · Đặc tả triển khai end-to-end
+# Event Labs Simulator · Đặc tả triển khai end-to-end
 
 > **Nhiệm vụ cho coding agent**  
 > Hãy trực tiếp xây dựng ứng dụng hoàn chỉnh trong repo, kết nối backend, OpenHarness, mô phỏng, UI và báo cáo, chạy thử từ trình duyệt rồi sửa các lỗi tìm được. Bàn giao mã chạy được, cấu hình mẫu, hướng dẫn khởi động và kết quả kiểm thử thực tế trong cùng một lần triển khai. Đừng dừng ở kế hoạch, khung mã hay giao diện phát lại dữ liệu mẫu.
@@ -95,7 +95,7 @@ flowchart TD
 | [tools/agent_tool.py](https://github.com/HKUDS/OpenHarness/blob/main/src/openharness/tools/agent_tool.py) và [tools/send_message_tool.py](https://github.com/HKUDS/OpenHarness/blob/main/src/openharness/tools/send_message_tool.py) | Đọc luồng tạo đồng đội và định tuyến. Nhánh subprocess có chỗ dùng `parent_session_id="main"` và gửi dưới tên `coordinator`. Ứng dụng cần ghi đúng phiên cha và ban gửi thật. |
 | [swarm/in_process.py](https://github.com/HKUDS/OpenHarness/blob/main/src/openharness/swarm/in_process.py) | Nhánh thiếu `query_context` có thể chạy stub. Mỗi phiên cần thực sự đi qua `run_query` với client đã cấu hình. |
 
-**Quyết định tích hợp.** Dùng các phiên logic trong cùng tiến trình Python. Viết hai công cụ riêng `spawn_session` và `send_message` ở lớp ứng dụng. Tên và chữ ký bên dưới là hợp đồng của Campus Chaos. Không đăng ký đồng thời công cụ trùng tên của upstream. Không cần sửa mã nguồn OpenHarness hoặc khởi chạy một CLI cho từng ban.
+**Quyết định tích hợp.** Dùng các phiên logic trong cùng tiến trình Python. Viết hai công cụ riêng `spawn_session` và `send_message` ở lớp ứng dụng. Tên và chữ ký bên dưới là hợp đồng của Event Labs. Không đăng ký đồng thời công cụ trùng tên của upstream. Không cần sửa mã nguồn OpenHarness hoặc khởi chạy một CLI cho từng ban.
 
 <a id="03-setup"></a>
 

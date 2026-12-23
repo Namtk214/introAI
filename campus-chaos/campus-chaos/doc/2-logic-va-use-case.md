@@ -1,4 +1,4 @@
-# EventLab: logic, use case và nhận xét từng màn hình
+# Event Labs: logic, use case và nhận xét từng màn hình
 
 Tài liệu dùng để viết báo cáo. Kiến trúc kỹ thuật nằm ở `1-kien-truc-he-thong.md`.
 
@@ -8,7 +8,7 @@ Các ảnh từ mục 3 chụp trên hệ thống thật, dữ liệu chủ yế
 
 Ban tổ chức thường chỉ có một bảng kế hoạch. Trên giấy mọi thứ khớp nhau, nhưng ngày diễn ra có thể thiếu người, hỏng máy, khách dồn đến một lúc. Người lập kế hoạch khó thấy hết những chuyện này, nhất là hậu quả dây chuyền: một phiên trễ 20 phút có thể làm hỏng tea-break sau đó.
 
-EventLab cho chạy thử kế hoạch, gây sự cố có chủ đích và đo hậu quả.
+Event Labs cho chạy thử kế hoạch, gây sự cố có chủ đích và đo hậu quả.
 
 ## 2. Logic của hệ thống
 
