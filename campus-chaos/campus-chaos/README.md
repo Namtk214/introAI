@@ -1,4 +1,4 @@
-# EventLab
+# Event Labs
 
 Chạy thử một sự kiện trên máy tính trước khi làm thật. Các ban AI cùng điều hành, một AI tên Chaos tạo sự cố. Hệ thống trả lời hai câu hỏi: kế hoạch này có chạy đúng không, và chuyện gì có thể xảy ra mà mình chưa nghĩ tới.
 

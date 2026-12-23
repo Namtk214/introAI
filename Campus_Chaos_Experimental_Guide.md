@@ -1,4 +1,4 @@
-# Campus Chaos Simulator — Experimental Guide
+# Event Labs Simulator — Experimental Guide
 
 > Đặc tả thực nghiệm dành cho coding agent. Đọc cùng `Campus_Chaos_Implementation_Guide(1).md`. Triển khai bộ cấu hình, runner và reporting bên dưới trên repo hiện tại; không thay thế kiến trúc mô phỏng, không phát lại hội thoại mẫu như kết quả thực nghiệm. Các tham số và kỳ vọng dưới đây là thiết kế đề xuất, chưa phải số liệu đã đo.
 

@@ -103,7 +103,7 @@ def create_app(root: Path = ROOT, data: Path | None = None, client_factory: Call
         await state["m"].close()
         db.close()
 
-    app = FastAPI(title="EventLab", lifespan=lifespan)
+    app = FastAPI(title="Event Labs", lifespan=lifespan)
     app.add_middleware(TrustedHostMiddleware, allowed_hosts=["localhost", "127.0.0.1", "testserver", *(h.strip() for h in os.environ.get("CAMPUS_ALLOWED_HOSTS", "").split(",") if h.strip())])
 
     @app.exception_handler(KeyError)

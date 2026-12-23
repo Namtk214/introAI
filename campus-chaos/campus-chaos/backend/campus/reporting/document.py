@@ -56,7 +56,7 @@ def document(d: dict[str, Any], t: EventTemplate, events: Iterable[dict[str, Any
     clock = lambda s: "không có" if s is None else f"{(s - d0 + opening) // 3600 % 24:02d}:{(s - d0 + opening) % 3600 // 60:02d}"  # noqa: E731
     insight, s = d.get("insight"), d["success"]
     failed = [CHECK_LABELS[k].lower() for k, v in r["checks"].items() if not v]
-    out: list[Block] = [("title", d["name"]), ("sub", "Báo cáo mô phỏng sự kiện, thực hiện bằng EventLab")]
+    out: list[Block] = [("title", d["name"]), ("sub", "Báo cáo mô phỏng sự kiện, thực hiện bằng Event Labs")]
 
     out.append(("h1", "1. Kết luận"))
     out.append(("verdict", ok, "Kế hoạch đạt yêu cầu" if ok else "Kế hoạch cần điều chỉnh. Chưa đạt: " + ", ".join(failed)))

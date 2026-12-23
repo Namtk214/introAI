@@ -1,10 +1,10 @@
-# EventLab: kiến trúc hệ thống
+# Event Labs: kiến trúc hệ thống
 
 Tài liệu này mô tả hệ thống được xây như thế nào và vì sao. Phần cách dùng, kết quả chạy thật và ảnh màn hình nằm ở `2-logic-va-use-case.md`.
 
-## 1. EventLab là gì
+## 1. Event Labs là gì
 
-EventLab giúp người tổ chức sự kiện chạy thử kế hoạch trên máy tính trước ngày diễn ra. Người dùng nhập kế hoạch. Nhiều AI đóng vai các ban tổ chức cùng điều hành, một AI khác tên Chaos cố tình gây sự cố. Cuối cùng hệ thống trả lời hai câu hỏi:
+Event Labs giúp người tổ chức sự kiện chạy thử kế hoạch trên máy tính trước ngày diễn ra. Người dùng nhập kế hoạch. Nhiều AI đóng vai các ban tổ chức cùng điều hành, một AI khác tên Chaos cố tình gây sự cố. Cuối cùng hệ thống trả lời hai câu hỏi:
 
 1. Với kế hoạch và nhân sự này, sự kiện có diễn ra đúng dự kiến không?
 2. Chuyện gì có thể xảy ra mà ban tổ chức chưa nghĩ tới?
