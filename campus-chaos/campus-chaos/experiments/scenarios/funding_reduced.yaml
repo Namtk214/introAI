@@ -1,0 +1,1 @@
+- {id: funding_reduced, title: Nhà tài trợ giảm 3 triệu đồng, day: -7, time: "09:00", effects: [{type: decrease_budget, target: budget, amount: 3000000}]}

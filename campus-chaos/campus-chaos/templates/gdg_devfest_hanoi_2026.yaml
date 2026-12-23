@@ -1,0 +1,472 @@
+id: gdg_devfest_hanoi_2026
+name: GDG DevFest Hanoi 2026
+description: 'Hội thảo công nghệ buổi chiều: 1 hội trường, 1 sảnh, tối đa 350 khách.'
+source_note: Lịch, số người theo nhóm và ngân sách dự trù lấy từ kế hoạch thật (đã bỏ thông tin cá nhân). Số người đăng ký,
+  tỷ lệ đến, sức chứa, thời gian phục vụ, ca trực và xác suất rủi ro là giả định, hãy chỉnh theo thực tế.
+prep_days: 14
+open: '13:00'
+close: '18:00'
+audience:
+  potential: 3000
+  target: 300
+  expected_registrations: 430
+  show_rate: 0.75
+  arrival_peak: '13:15'
+  arrival_spread_min: 15
+  patience_min: 35
+budget:
+  cap_vnd: 145939000
+  items:
+  - id: hall
+    name: Hội trường
+    planned_vnd: 55000000
+    cuttable: false
+  - id: teabreak
+    name: Tea-break
+    planned_vnd: 24000000
+    cuttable: true
+  - id: construction
+    name: Thi công, bàn ghế
+    planned_vnd: 18200000
+    cuttable: true
+  - id: internet
+    name: Internet, TV
+    planned_vnd: 9200000
+    cuttable: false
+  - id: printing
+    name: In ấn, thẻ, sticker
+    planned_vnd: 2420000
+    cuttable: true
+  - id: guest_gifts
+    name: Quà cho khách
+    planned_vnd: 2100000
+    cuttable: true
+  - id: speaker_gifts
+    name: Quà diễn giả, đối tác
+    planned_vnd: 1400000
+    cuttable: true
+  - id: crew_food
+    name: Ăn uống ban tổ chức
+    planned_vnd: 6850000
+    cuttable: true
+  - id: crew_kit
+    name: Áo, thẻ ban tổ chức
+    planned_vnd: 7450000
+    cuttable: true
+  - id: media
+    name: Truyền thông, quay chụp
+    planned_vnd: 4500000
+    cuttable: true
+  - id: other
+    name: Vận chuyển, đàm, khác
+    planned_vnd: 1530000
+    cuttable: false
+venues:
+- id: main_hall
+  name: Hội trường chính
+  capacity: 350
+- id: lobby
+  name: Sảnh
+  capacity: 250
+equipment:
+- id: led_screen
+  name: Màn hình LED
+  venue: main_hall
+  spares: 0
+  power_source: stage_power
+  repair_min: 15
+  repair_cost_vnd: 500000
+- id: hall_audio
+  name: Âm thanh hội trường
+  venue: main_hall
+  spares: 1
+  power_source: stage_power
+  repair_min: 10
+- id: hall_wifi
+  name: Internet hội trường
+  venue: main_hall
+  spares: 0
+  repair_min: 20
+- id: qr_scanner
+  name: Ứng dụng quét QR
+  venue: lobby
+  spares: 1
+  repair_min: 10
+staff:
+- id: lead_01
+  name: Lead 01
+  team: Lead
+  skills: &id001
+  - checkin
+  - lobby
+  - hall
+  - serving
+- id: lead_02
+  name: Lead 02
+  team: Lead
+  skills: *id001
+- id: log_01
+  name: Logistics 01
+  team: Logistics
+  skills: &id002
+  - checkin
+  - lobby
+  - hall
+  - serving
+- id: log_02
+  name: Logistics 02
+  team: Logistics
+  skills: *id002
+- id: log_03
+  name: Logistics 03
+  team: Logistics
+  skills: *id002
+- id: log_04
+  name: Logistics 04
+  team: Logistics
+  skills: *id002
+- id: log_05
+  name: Logistics 05
+  team: Logistics
+  skills: *id002
+- id: log_06
+  name: Logistics 06
+  team: Logistics
+  skills: *id002
+- id: log_07
+  name: Logistics 07
+  team: Logistics
+  skills: *id002
+- id: log_08
+  name: Logistics 08
+  team: Logistics
+  skills: *id002
+- id: tech_01
+  name: Technical 01
+  team: Technical
+  skills: &id003
+  - checkin
+  - stage
+- id: tech_02
+  name: Technical 02
+  team: Technical
+  skills: *id003
+- id: tech_03
+  name: Technical 03
+  team: Technical
+  skills: *id003
+- id: tech_04
+  name: Technical 04
+  team: Technical
+  skills: *id003
+- id: tech_05
+  name: Technical 05
+  team: Technical
+  skills: *id003
+- id: fac_01
+  name: Facilitator 01
+  team: Facilitator
+  skills: &id004
+  - facilitate
+  - lobby
+- id: fac_02
+  name: Facilitator 02
+  team: Facilitator
+  skills: *id004
+- id: fac_03
+  name: Facilitator 03
+  team: Facilitator
+  skills: *id004
+- id: fac_04
+  name: Facilitator 04
+  team: Facilitator
+  skills: *id004
+- id: fac_05
+  name: Facilitator 05
+  team: Facilitator
+  skills: *id004
+- id: fac_06
+  name: Facilitator 06
+  team: Facilitator
+  skills: *id004
+- id: pr_01
+  name: PR 01
+  team: PR
+  skills: &id005
+  - lobby
+  - checkin
+- id: pr_02
+  name: PR 02
+  team: PR
+  skills: *id005
+- id: pr_03
+  name: PR 03
+  team: PR
+  skills: *id005
+- id: pr_04
+  name: PR 04
+  team: PR
+  skills: *id005
+- id: pr_05
+  name: PR 05
+  team: PR
+  skills: *id005
+- id: media_01
+  name: Media 01
+  team: Media
+  skills: &id006
+  - media
+- id: media_02
+  name: Media 02
+  team: Media
+  skills: *id006
+- id: media_03
+  name: Media 03
+  team: Media
+  skills: *id006
+- id: media_04
+  name: Media 04
+  team: Media
+  skills: *id006
+- id: mc_01
+  name: MC 01
+  team: MC
+  skills:
+  - mc
+activities:
+- id: checkin
+  name: Check-in
+  kind: queue
+  start: '13:00'
+  end: '17:00'
+  venue: lobby
+  appeal: 1.0
+  staff:
+  - log_01
+  - log_02
+  - tech_01
+  staff_needed: 3
+  skill: checkin
+  equipment:
+  - qr_scanner
+  is_gate: true
+  max_desks: 6
+  service_seconds: 30
+  setup_seconds: 300
+  alert_threshold: 30
+- id: opening
+  name: Khai mạc
+  kind: session
+  start: '13:30'
+  end: '13:45'
+  venue: main_hall
+  appeal: 0.95
+  staff:
+  - mc_01
+  - tech_02
+  - log_03
+  staff_needed: 3
+  equipment:
+  - led_screen
+  - hall_audio
+- id: keynote
+  name: Keynote
+  kind: session
+  start: '13:45'
+  end: '14:10'
+  venue: main_hall
+  appeal: 0.95
+  staff:
+  - mc_01
+  - tech_02
+  - log_03
+  staff_needed: 3
+  equipment:
+  - led_screen
+  - hall_audio
+  has_speaker: true
+- id: tech_talk_1
+  name: Technical Talk 1
+  kind: session
+  start: '14:10'
+  end: '14:45'
+  venue: main_hall
+  appeal: 0.9
+  staff:
+  - tech_02
+  - log_03
+  staff_needed: 2
+  equipment:
+  - led_screen
+  - hall_audio
+  has_speaker: true
+- id: workshop
+  name: Hands-on Workshop
+  kind: session
+  start: '14:45'
+  end: '15:35'
+  venue: main_hall
+  appeal: 0.85
+  staff:
+  - tech_02
+  - fac_01
+  - fac_02
+  - fac_03
+  - fac_04
+  - fac_05
+  staff_needed: 6
+  equipment:
+  - led_screen
+  - hall_wifi
+  - hall_audio
+  has_speaker: true
+- id: tea_break
+  name: Tea-break
+  kind: supply
+  start: '15:35'
+  end: '15:50'
+  venue: lobby
+  appeal: 0.9
+  staff:
+  - log_04
+  - log_05
+  - log_06
+  staff_needed: 3
+  skill: serving
+  max_desks: 6
+  service_seconds: 8
+  setup_seconds: 120
+  alert_threshold: 60
+  stock: 300
+  unit_cost_vnd: 80000
+- id: booths
+  name: Gian hàng và minigame
+  kind: open_area
+  start: '14:10'
+  end: '17:00'
+  venue: lobby
+  appeal: 0.5
+  staff:
+  - pr_01
+  - pr_02
+  - log_07
+  staff_needed: 3
+  skill: lobby
+- id: awards
+  name: Trình bày và trao giải workshop
+  kind: session
+  start: '15:50'
+  end: '16:20'
+  venue: main_hall
+  appeal: 0.8
+  staff:
+  - mc_01
+  - tech_02
+  staff_needed: 2
+  equipment:
+  - led_screen
+  - hall_audio
+  depends_on:
+  - workshop
+- id: tech_talk_2
+  name: Technical Talk 2
+  kind: session
+  start: '16:20'
+  end: '17:05'
+  venue: main_hall
+  appeal: 0.75
+  staff:
+  - tech_02
+  - log_03
+  staff_needed: 2
+  equipment:
+  - led_screen
+  - hall_audio
+  has_speaker: true
+- id: slido
+  name: Slido
+  kind: session
+  start: '17:05'
+  end: '17:30'
+  venue: main_hall
+  appeal: 0.7
+  staff:
+  - mc_01
+  - tech_03
+  staff_needed: 2
+  equipment:
+  - led_screen
+  - hall_wifi
+  - hall_audio
+- id: closing
+  name: Bế mạc
+  kind: session
+  start: '17:30'
+  end: '17:45'
+  venue: main_hall
+  appeal: 0.7
+  staff:
+  - mc_01
+  - tech_02
+  staff_needed: 2
+  equipment:
+  - led_screen
+  - hall_audio
+departments:
+- id: director
+  name: Director
+  mission: Giữ mục tiêu chung của sự kiện, phân công và chốt phương án khi các ban bất đồng.
+  style: Hỏi ngắn, chốt nhanh, luôn nêu lý do.
+  capabilities:
+  - leadership
+- id: finance
+  name: Finance
+  mission: Bảo vệ ngân sách, chỉ duyệt khoản chi có lợi ích rõ ràng.
+  style: Thận trọng, hỏi con số trước khi đồng ý.
+  capabilities:
+  - finance
+- id: hr
+  name: HR
+  mission: Bảo đảm mỗi vị trí đủ người đúng kỹ năng và không ai bị xếp trùng ca.
+  style: Nêu tên người và khung giờ cụ thể.
+  capabilities:
+  - staffing
+- id: logistics
+  name: Logistics
+  mission: Giữ luồng khách, quầy, phòng và đồ phát chạy trơn tru.
+  style: Thực tế, tính theo công suất.
+  capabilities:
+  - operations
+- id: program
+  name: Program
+  mission: Giữ lịch chương trình đúng giờ và chất lượng nội dung.
+  style: Nghĩ tới tác động dây chuyền lên các phiên sau.
+  capabilities:
+  - program
+- id: marketing
+  name: Marketing
+  mission: Đạt đủ số khách mục tiêu và giữ uy tín sự kiện.
+  style: Chủ động, nghĩ từ góc nhìn của khách.
+  capabilities:
+  - promotion
+- id: technical
+  name: Technical
+  mission: Giữ thiết bị và mạng hoạt động, có phương án dự phòng.
+  style: Chính xác, nêu thời gian khắc phục.
+  capabilities:
+  - technical
+risks:
+- type: staff_absent
+  probability: 0.05
+- type: equipment_failure
+  probability: 0.05
+- type: speaker_late
+  probability: 0.08
+- type: speaker_cancel
+  probability: 0.02
+- type: rain
+  probability: 0.2
+- type: supply_short
+  probability: 0.1
+- type: funding_cut
+  probability: 0.05

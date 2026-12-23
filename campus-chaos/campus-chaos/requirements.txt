@@ -1,0 +1,11 @@
+openharness-ai @ git+https://github.com/HKUDS/OpenHarness.git@6007fcc371541e3d37fc617965378b532e194698
+fastapi
+uvicorn[standard]
+pydantic>=2
+pyyaml
+jinja2
+httpx
+pytest
+pytest-asyncio
+matplotlib
+python-docx==1.2.0

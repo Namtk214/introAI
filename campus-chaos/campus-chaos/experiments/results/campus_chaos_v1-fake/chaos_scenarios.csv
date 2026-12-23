@@ -1,0 +1,9 @@
+run_id,config_id,seed,scenario_id,title,reason,evidence_ids,effect_types,targets,status,rejection_or_skip_reason,triggered_sim_s,resulting_incident_ids
+run-20261223-013729-1ff7,C7,42,scn-001,Bí mật: một người vắng,Không có người thay sẵn,checkin,mark_staff_absent,vol_01,TRIGGERED,,1209900,inc-001
+run-20261223-013729-1ff7,C7,42,scn-002,Bí mật: một người vắng,Không có người thay sẵn,checkin,mark_staff_absent,vol_02,TRIGGERED,,1212600,inc-004
+run-20261223-013729-1ff7,C7,42,scn-003,Bí mật: một người vắng,Không có người thay sẵn,keynote,mark_staff_absent,vol_03,REJECTED,"Thời điểm đã qua, bây giờ là D0 12:05",,
+run-20261223-013729-1ff7,C7,42,scn-004,Bí mật: một người vắng,Không có người thay sẵn,keynote,mark_staff_absent,vol_03,REJECTED,"Thời điểm đã qua, bây giờ là D0 12:07",,
+run-20261223-013751-a889,P1,42,scn-001,Bí mật: một người vắng,Không có người thay sẵn,checkin,mark_staff_absent,vol_01,TRIGGERED,,1209900,inc-001
+run-20261223-013751-a889,P1,42,scn-002,Bí mật: một người vắng,Không có người thay sẵn,checkin,mark_staff_absent,vol_02,TRIGGERED,,1212600,inc-004
+run-20261223-013751-a889,P1,42,scn-003,Bí mật: một người vắng,Không có người thay sẵn,keynote,mark_staff_absent,vol_03,REJECTED,"Thời điểm đã qua, bây giờ là D0 12:05",,
+run-20261223-013751-a889,P1,42,scn-004,Bí mật: một người vắng,Không có người thay sẵn,keynote,mark_staff_absent,vol_03,REJECTED,"Thời điểm đã qua, bây giờ là D0 12:07",,

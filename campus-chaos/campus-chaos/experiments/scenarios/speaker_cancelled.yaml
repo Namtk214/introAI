@@ -1,0 +1,1 @@
+- {id: speaker_cancelled, title: Diễn giả keynote hủy tham gia, day: -1, time: "09:00", effects: [{type: speaker_absent, target: keynote}]}

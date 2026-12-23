@@ -1,0 +1,1 @@
+- {id: volunteer_absent, title: Volunteer 02 không đến, day: 0, time: "07:55", effects: [{type: mark_staff_absent, target: vol_02}]}

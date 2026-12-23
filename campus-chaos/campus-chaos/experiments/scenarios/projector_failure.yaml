@@ -1,0 +1,1 @@
+- {id: projector_failure, title: Máy chiếu Room A bị lỗi, day: 0, time: "10:30", only_if_running: workshop_a, effects: [{type: disable_equipment, target: projector_a, duration_min: 15}]}

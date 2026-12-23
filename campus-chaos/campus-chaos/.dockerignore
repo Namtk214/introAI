@@ -1,0 +1,13 @@
+.env
+.venv
+runs
+runs-fake
+data
+doc
+experiments
+.pytest_cache
+**/__pycache__
+frontend/node_modules
+frontend/dist
+frontend/test-results*
+backend/tests

@@ -1,0 +1,50 @@
+run_id,config_id,seed,discussion_id,incident_id,n_messages,participants,disposition,decision_type,evidence_ids,review_status
+run-20261223-013619-e9d7,C0,42,disc-001,,2,hr logistics,Đã chốt phần chuẩn bị,,evt-48 evt-55,unreviewed
+run-20261223-013619-e9d7,C0,42,disc-002,inc-001,0,,Đã chốt phương án,OPEN_DESK,,unreviewed
+run-20261223-013619-e9d7,C0,42,disc-003,inc-002,0,,Đã chốt phương án,OPEN_DESK,,unreviewed
+run-20261223-013619-88e2,C1,42,disc-001,,2,hr logistics,Đã chốt phần chuẩn bị,,evt-48 evt-55,unreviewed
+run-20261223-013619-88e2,C1,42,disc-002,inc-001,0,,Đã chốt phương án,SHIFT_STAFF,,unreviewed
+run-20261223-013619-88e2,C1,42,disc-003,inc-002,0,,Đã chốt phương án,OPEN_DESK,,unreviewed
+run-20261223-013619-88e2,C1,42,disc-004,inc-003,0,,Đã chốt phương án,SHIFT_STAFF,,unreviewed
+run-20261223-013619-88e2,C1,42,disc-005,inc-004,0,,Đã chốt phương án,OPEN_DESK,,unreviewed
+run-20261223-013640-1887,C2,42,disc-001,,2,hr logistics,Đã chốt phần chuẩn bị,,evt-48 evt-55,unreviewed
+run-20261223-013640-1887,C2,42,disc-002,inc-001,0,,Đã chốt phương án,OPEN_DESK,,unreviewed
+run-20261223-013640-1887,C2,42,disc-003,inc-002,0,,Không có phương án nào được chốt,,,unreviewed
+run-20261223-013640-1887,C2,42,disc-004,inc-003,0,,Đã chốt phương án,OPEN_DESK,,unreviewed
+run-20261223-013641-4e3f,C3,42,disc-001,,2,hr logistics,Đã chốt phần chuẩn bị,,evt-48 evt-55,unreviewed
+run-20261223-013641-4e3f,C3,42,disc-002,inc-001,0,,Không có phương án nào được chốt,,,unreviewed
+run-20261223-013641-4e3f,C3,42,disc-003,inc-002,0,,Đã chốt phương án,OPEN_DESK,,unreviewed
+run-20261223-013641-4e3f,C3,42,disc-004,inc-003,0,,Đã chốt phương án,OPEN_DESK,,unreviewed
+run-20261223-013641-4e3f,C3,42,disc-005,inc-004,0,,Không có phương án nào được chốt,,,unreviewed
+run-20261223-013706-8664,C4,42,disc-001,,2,hr logistics,Đã chốt phần chuẩn bị,,evt-48 evt-55,unreviewed
+run-20261223-013706-8664,C4,42,disc-002,inc-001,0,,Không có phương án nào được chốt,,,unreviewed
+run-20261223-013706-8664,C4,42,disc-003,inc-002,0,,Đã chốt phương án,OPEN_DESK,,unreviewed
+run-20261223-013706-8664,C4,42,disc-004,inc-003,0,,Không có phương án nào được chốt,,,unreviewed
+run-20261223-013706-8664,C4,42,disc-005,inc-004,0,,Đã chốt phương án,OPEN_DESK,,unreviewed
+run-20261223-013707-bdc8,C5,42,disc-001,,2,hr logistics,Đã chốt phần chuẩn bị,,evt-48 evt-55,unreviewed
+run-20261223-013707-bdc8,C5,42,disc-002,inc-001,0,,Không có phương án nào được chốt,,,unreviewed
+run-20261223-013707-bdc8,C5,42,disc-003,inc-002,0,,Không có phương án nào được chốt,,,unreviewed
+run-20261223-013707-bdc8,C5,42,disc-004,inc-003,0,,Không có phương án nào được chốt,,,unreviewed
+run-20261223-013707-bdc8,C5,42,disc-005,inc-004,0,,Đã chốt phương án,SHIFT_STAFF,,unreviewed
+run-20261223-013707-bdc8,C5,42,disc-006,inc-005,0,,Đã chốt phương án,OPEN_DESK,,unreviewed
+run-20261223-013728-595d,C6,42,disc-001,,2,hr logistics,Đã chốt phần chuẩn bị,,evt-48 evt-55,unreviewed
+run-20261223-013728-595d,C6,42,disc-002,inc-001,0,,Không có phương án nào được chốt,,,unreviewed
+run-20261223-013728-595d,C6,42,disc-003,inc-002,0,,Đã chốt phương án,OPEN_DESK,,unreviewed
+run-20261223-013728-595d,C6,42,disc-004,inc-003,0,,Đã chốt phương án,OPEN_DESK,,unreviewed
+run-20261223-013728-595d,C6,42,disc-005,inc-004,0,,Không có phương án nào được chốt,,,unreviewed
+run-20261223-013729-1ff7,C7,42,disc-001,,2,hr logistics,Đã chốt phần chuẩn bị,,evt-48 evt-55,unreviewed
+run-20261223-013729-1ff7,C7,42,disc-002,inc-001,0,,Đã chốt phương án,SHIFT_STAFF,,unreviewed
+run-20261223-013729-1ff7,C7,42,disc-003,inc-002,0,,Không có phương án nào được chốt,,,unreviewed
+run-20261223-013729-1ff7,C7,42,disc-004,inc-003,0,,Đã chốt phương án,OPEN_DESK,,unreviewed
+run-20261223-013729-1ff7,C7,42,disc-005,inc-004,0,,Đã chốt phương án,SHIFT_STAFF,,unreviewed
+run-20261223-013729-1ff7,C7,42,disc-006,inc-005,0,,Đã chốt phương án,SHIFT_STAFF,,unreviewed
+run-20261223-013729-1ff7,C7,42,disc-007,inc-006,0,,Đã chốt phương án,OPEN_DESK,,unreviewed
+run-20261223-013751-a889,P1,42,disc-001,,2,hr logistics,Đã chốt phần chuẩn bị,,evt-48 evt-55,unreviewed
+run-20261223-013751-a889,P1,42,disc-002,inc-001,0,,Đã chốt phương án,SHIFT_STAFF,,unreviewed
+run-20261223-013751-a889,P1,42,disc-003,inc-002,0,,Không có phương án nào được chốt,,,unreviewed
+run-20261223-013751-a889,P1,42,disc-004,inc-003,0,,Đã chốt phương án,OPEN_DESK,,unreviewed
+run-20261223-013751-a889,P1,42,disc-005,inc-004,0,,Đã chốt phương án,SHIFT_STAFF,,unreviewed
+run-20261223-013751-a889,P1,42,disc-006,inc-005,0,,Không có phương án nào được chốt,,,unreviewed
+run-20261223-013751-a889,P1,42,disc-007,inc-006,0,,Đã chốt phương án,SHIFT_STAFF,,unreviewed
+run-20261223-013751-a889,P1,42,disc-008,inc-007,0,,Đã chốt phương án,OPEN_DESK,,unreviewed
+run-20261223-013751-a889,P1,42,disc-009,inc-008,0,,Không có phương án nào được chốt,,,unreviewed
