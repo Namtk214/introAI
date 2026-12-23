@@ -1,0 +1,339 @@
+id: campus_music_night
+name: Music Festival
+description: Đêm nhạc ngoài trời với cổng soát vé, ba tiết mục nối tiếp và khu ẩm thực.
+source_note: Toàn bộ số liệu là giả định để minh họa một loại sự kiện khác.
+prep_days: 21
+open: '17:00'
+close: '22:30'
+audience:
+  potential: 5000
+  target: 800
+  expected_registrations: 1100
+  show_rate: 0.8
+  arrival_peak: '18:00'
+  arrival_spread_min: 25
+  patience_min: 40
+budget:
+  cap_vnd: 120000000
+  items:
+  - id: stage
+    name: Sân khấu, âm thanh, ánh sáng
+    planned_vnd: 55000000
+    cuttable: false
+  - id: artists
+    name: Nghệ sĩ
+    planned_vnd: 35000000
+    cuttable: false
+  - id: security
+    name: An ninh, y tế
+    planned_vnd: 10000000
+    cuttable: false
+  - id: marketing
+    name: Quảng bá
+    planned_vnd: 8000000
+    cuttable: true
+  - id: decor
+    name: Trang trí
+    planned_vnd: 6000000
+    cuttable: true
+venues:
+- id: yard
+  name: Sân chính
+  capacity: 1000
+- id: gate_area
+  name: Khu cổng
+  capacity: 400
+- id: food_street
+  name: Khu ẩm thực
+  capacity: 300
+equipment:
+- id: main_pa
+  name: Dàn âm thanh
+  venue: yard
+  power_source: generator
+  repair_min: 25
+  repair_cost_vnd: 2000000
+- id: stage_light
+  name: Ánh sáng sân khấu
+  venue: yard
+  spares: 1
+  power_source: generator
+  repair_min: 15
+- id: ticket_scanner
+  name: Máy soát vé
+  venue: gate_area
+  spares: 2
+  repair_min: 10
+staff:
+- id: gate_01
+  name: Gate Crew 01
+  team: Gate Crew
+  skills: &id001
+  - gate
+- id: gate_02
+  name: Gate Crew 02
+  team: Gate Crew
+  skills: *id001
+- id: gate_03
+  name: Gate Crew 03
+  team: Gate Crew
+  skills: *id001
+- id: gate_04
+  name: Gate Crew 04
+  team: Gate Crew
+  skills: *id001
+- id: gate_05
+  name: Gate Crew 05
+  team: Gate Crew
+  skills: *id001
+- id: gate_06
+  name: Gate Crew 06
+  team: Gate Crew
+  skills: *id001
+- id: gate_07
+  name: Gate Crew 07
+  team: Gate Crew
+  skills: *id001
+- id: gate_08
+  name: Gate Crew 08
+  team: Gate Crew
+  skills: *id001
+- id: stage_01
+  name: Stage Crew 01
+  team: Stage Crew
+  skills: &id002
+  - stage
+- id: stage_02
+  name: Stage Crew 02
+  team: Stage Crew
+  skills: *id002
+- id: stage_03
+  name: Stage Crew 03
+  team: Stage Crew
+  skills: *id002
+- id: stage_04
+  name: Stage Crew 04
+  team: Stage Crew
+  skills: *id002
+- id: stage_05
+  name: Stage Crew 05
+  team: Stage Crew
+  skills: *id002
+- id: stage_06
+  name: Stage Crew 06
+  team: Stage Crew
+  skills: *id002
+- id: sec_01
+  name: Security 01
+  team: Security
+  skills: &id003
+  - security
+  - gate
+- id: sec_02
+  name: Security 02
+  team: Security
+  skills: *id003
+- id: sec_03
+  name: Security 03
+  team: Security
+  skills: *id003
+- id: sec_04
+  name: Security 04
+  team: Security
+  skills: *id003
+- id: sec_05
+  name: Security 05
+  team: Security
+  skills: *id003
+- id: sec_06
+  name: Security 06
+  team: Security
+  skills: *id003
+- id: sec_07
+  name: Security 07
+  team: Security
+  skills: *id003
+- id: sec_08
+  name: Security 08
+  team: Security
+  skills: *id003
+- id: food_01
+  name: Food Crew 01
+  team: Food Crew
+  skills: &id004
+  - serving
+- id: food_02
+  name: Food Crew 02
+  team: Food Crew
+  skills: *id004
+- id: food_03
+  name: Food Crew 03
+  team: Food Crew
+  skills: *id004
+- id: food_04
+  name: Food Crew 04
+  team: Food Crew
+  skills: *id004
+- id: food_05
+  name: Food Crew 05
+  team: Food Crew
+  skills: *id004
+activities:
+- id: ticket_gate
+  name: Soát vé
+  kind: queue
+  start: '17:00'
+  end: '21:00'
+  venue: gate_area
+  appeal: 1.0
+  staff:
+  - gate_01
+  - gate_02
+  - gate_03
+  - gate_04
+  - gate_05
+  - gate_06
+  staff_needed: 6
+  skill: gate
+  equipment:
+  - ticket_scanner
+  is_gate: true
+  max_desks: 10
+  service_seconds: 25
+  setup_seconds: 240
+  alert_threshold: 60
+- id: food_court
+  name: Phát nước và đồ ăn nhẹ
+  kind: supply
+  start: '17:30'
+  end: '21:00'
+  venue: food_street
+  appeal: 0.5
+  staff:
+  - food_01
+  - food_02
+  - food_03
+  staff_needed: 3
+  skill: serving
+  max_desks: 5
+  service_seconds: 25
+  setup_seconds: 180
+  alert_threshold: 50
+  stock: 500
+  unit_cost_vnd: 15000
+- id: opening_act
+  name: Tiết mục mở màn
+  kind: session
+  start: '18:45'
+  end: '19:15'
+  venue: yard
+  appeal: 0.8
+  staff:
+  - stage_01
+  - stage_02
+  - sec_01
+  - sec_02
+  staff_needed: 4
+  equipment:
+  - main_pa
+  - stage_light
+  has_speaker: true
+- id: band_battle
+  name: Band Battle
+  kind: session
+  start: '19:25'
+  end: '20:25'
+  venue: yard
+  appeal: 0.9
+  staff:
+  - stage_01
+  - stage_02
+  - sec_01
+  - sec_02
+  staff_needed: 4
+  equipment:
+  - main_pa
+  - stage_light
+- id: headliner
+  name: Nghệ sĩ chính
+  kind: session
+  start: '20:45'
+  end: '21:45'
+  venue: yard
+  appeal: 0.98
+  staff:
+  - stage_03
+  - stage_04
+  - sec_01
+  - sec_02
+  - sec_03
+  - sec_04
+  staff_needed: 6
+  equipment:
+  - main_pa
+  - stage_light
+  has_speaker: true
+departments:
+- id: director
+  name: Director
+  mission: Giữ mục tiêu chung của sự kiện, phân công và chốt phương án khi các ban bất đồng.
+  style: Hỏi ngắn, chốt nhanh, luôn nêu lý do.
+  capabilities:
+  - leadership
+- id: finance
+  name: Finance
+  mission: Bảo vệ ngân sách, chỉ duyệt khoản chi có lợi ích rõ ràng.
+  style: Thận trọng, hỏi con số trước khi đồng ý.
+  capabilities:
+  - finance
+- id: hr
+  name: HR
+  mission: Bảo đảm mỗi vị trí đủ người đúng kỹ năng và không ai bị xếp trùng ca.
+  style: Nêu tên người và khung giờ cụ thể.
+  capabilities:
+  - staffing
+- id: logistics
+  name: Logistics
+  mission: Giữ luồng khách, quầy, phòng và đồ phát chạy trơn tru.
+  style: Thực tế, tính theo công suất.
+  capabilities:
+  - operations
+- id: marketing
+  name: Marketing
+  mission: Đạt đủ số khách mục tiêu và giữ uy tín sự kiện.
+  style: Chủ động, nghĩ từ góc nhìn của khách.
+  capabilities:
+  - promotion
+- id: technical
+  name: Technical
+  mission: Giữ thiết bị và mạng hoạt động, có phương án dự phòng.
+  style: Chính xác, nêu thời gian khắc phục.
+  capabilities:
+  - technical
+- id: security
+  name: Security
+  mission: Giữ an toàn cho khán giả và khu vực sân khấu, cảnh báo khi quá đông.
+  style: Dứt khoát, ưu tiên an toàn hơn tiến độ.
+  capabilities:
+  - experience
+- id: artist_relations
+  name: Artist Relations
+  mission: Chăm sóc nghệ sĩ và giữ đúng giờ diễn.
+  style: Mềm mỏng, luôn có phương án thay thế.
+  capabilities:
+  - program
+risks:
+- type: staff_absent
+  probability: 0.05
+- type: equipment_failure
+  probability: 0.06
+- type: speaker_late
+  probability: 0.12
+- type: speaker_cancel
+  probability: 0.03
+- type: rain
+  probability: 0.25
+- type: supply_short
+  probability: 0.1
+- type: funding_cut
+  probability: 0.05

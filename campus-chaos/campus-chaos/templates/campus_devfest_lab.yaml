@@ -1,0 +1,289 @@
+id: campus_devfest_lab
+name: Campus Event (Demo)
+description: Hội thảo công nghệ mẫu trong khuôn viên trường, đủ 9 ban AI.
+source_note: Toàn bộ số liệu là giả định trong đặc tả thí nghiệm.
+prep_days: 14
+open: 08:00
+close: '16:00'
+audience:
+  potential: 2000
+  target: 220
+  expected_registrations: 300
+  show_rate: 0.75
+  arrival_peak: 08:20
+  arrival_spread_min: 15
+  patience_min: 30
+budget:
+  cap_vnd: 18000000
+  items:
+  - id: venue
+    name: Thuê phòng
+    planned_vnd: 5000000
+    cuttable: false
+  - id: lunch
+    name: Ăn trưa
+    planned_vnd: 7000000
+    cuttable: true
+  - id: media
+    name: Truyền thông
+    planned_vnd: 2000000
+    cuttable: true
+  - id: printing
+    name: In ấn
+    planned_vnd: 1500000
+    cuttable: true
+venues:
+- id: hall
+  name: Hall
+  capacity: 250
+- id: room_a
+  name: Room A
+  capacity: 120
+- id: room_b
+  name: Room B
+  capacity: 120
+equipment:
+- id: projector_hall
+  name: Máy chiếu Hall
+  venue: hall
+  spares: 0
+- id: projector_a
+  name: Máy chiếu Room A
+  venue: room_a
+  spares: 1
+  power_source: room_a_power
+- id: router_a
+  name: Router Room A
+  venue: room_a
+  spares: 0
+  power_source: room_a_power
+- id: projector_b
+  name: Máy chiếu Room B
+  venue: room_b
+  spares: 0
+staff:
+- id: vol_01
+  name: Volunteer 01
+  team: Volunteer
+  skills: &id001
+  - checkin
+  - hall
+  - serving
+- id: vol_02
+  name: Volunteer 02
+  team: Volunteer
+  skills: *id001
+- id: vol_03
+  name: Volunteer 03
+  team: Volunteer
+  skills: *id001
+- id: vol_04
+  name: Volunteer 04
+  team: Volunteer
+  skills: *id001
+- id: vol_05
+  name: Volunteer 05
+  team: Volunteer
+  skills: *id001
+- id: vol_06
+  name: Volunteer 06
+  team: Volunteer
+  skills: *id001
+- id: vol_07
+  name: Volunteer 07
+  team: Volunteer
+  skills: *id001
+- id: vol_08
+  name: Volunteer 08
+  team: Volunteer
+  skills: *id001
+- id: vol_09
+  name: Volunteer 09
+  team: Volunteer
+  skills: *id001
+- id: vol_10
+  name: Volunteer 10
+  team: Volunteer
+  skills: *id001
+- id: vol_11
+  name: Volunteer 11
+  team: Volunteer
+  skills: *id001
+- id: vol_12
+  name: Volunteer 12
+  team: Volunteer
+  skills: *id001
+activities:
+- id: checkin
+  name: Check-in
+  kind: queue
+  start: 08:00
+  end: '12:00'
+  venue: hall
+  appeal: 1.0
+  staff:
+  - vol_01
+  - vol_02
+  staff_needed: 2
+  skill: checkin
+  is_gate: true
+  max_desks: 3
+  service_seconds: 30
+  setup_seconds: 300
+  alert_threshold: 20
+- id: keynote
+  name: Keynote
+  kind: session
+  start: 09:00
+  end: '10:00'
+  venue: hall
+  appeal: 0.95
+  staff:
+  - vol_03
+  - vol_04
+  staff_needed: 2
+  equipment:
+  - projector_hall
+  has_speaker: true
+- id: workshop_a
+  name: Workshop A
+  kind: session
+  start: '10:15'
+  end: '11:45'
+  venue: room_a
+  appeal: 0.5
+  staff:
+  - vol_05
+  - vol_07
+  staff_needed: 2
+  equipment:
+  - projector_a
+  - router_a
+  has_speaker: true
+- id: workshop_b
+  name: Workshop B
+  kind: session
+  start: '10:15'
+  end: '11:45'
+  venue: room_b
+  appeal: 0.45
+  staff:
+  - vol_08
+  - vol_09
+  staff_needed: 2
+  equipment:
+  - projector_b
+  has_speaker: true
+- id: lunch
+  name: Ăn trưa
+  kind: supply
+  start: '12:00'
+  end: '13:00'
+  venue: hall
+  appeal: 0.95
+  staff:
+  - vol_01
+  - vol_02
+  - vol_10
+  staff_needed: 3
+  skill: serving
+  max_desks: 5
+  service_seconds: 20
+  setup_seconds: 180
+  alert_threshold: 60
+  stock: 230
+  unit_cost_vnd: 30000
+- id: networking
+  name: Networking
+  kind: open_area
+  start: '13:00'
+  end: '15:00'
+  venue: hall
+  appeal: 0.7
+  staff:
+  - vol_03
+  - vol_11
+  staff_needed: 2
+- id: closing
+  name: Bế mạc
+  kind: session
+  start: '15:15'
+  end: '15:45'
+  venue: hall
+  appeal: 0.8
+  staff:
+  - vol_04
+  - vol_05
+  staff_needed: 2
+  equipment:
+  - projector_hall
+departments:
+- id: director
+  name: Director
+  mission: Giữ mục tiêu chung của sự kiện, phân công và chốt phương án khi các ban bất đồng.
+  style: Hỏi ngắn, chốt nhanh, luôn nêu lý do.
+  capabilities:
+  - leadership
+- id: finance
+  name: Finance
+  mission: Bảo vệ ngân sách, chỉ duyệt khoản chi có lợi ích rõ ràng.
+  style: Thận trọng, hỏi con số trước khi đồng ý.
+  capabilities:
+  - finance
+- id: hr
+  name: HR
+  mission: Bảo đảm mỗi vị trí đủ người đúng kỹ năng và không ai bị xếp trùng ca.
+  style: Nêu tên người và khung giờ cụ thể.
+  capabilities:
+  - staffing
+- id: logistics
+  name: Logistics
+  mission: Giữ luồng khách, quầy, phòng và đồ phát chạy trơn tru.
+  style: Thực tế, tính theo công suất.
+  capabilities:
+  - operations
+- id: program
+  name: Program
+  mission: Giữ lịch chương trình đúng giờ và chất lượng nội dung.
+  style: Nghĩ tới tác động dây chuyền lên các phiên sau.
+  capabilities:
+  - program
+- id: marketing
+  name: Marketing
+  mission: Đạt đủ số khách mục tiêu và giữ uy tín sự kiện.
+  style: Chủ động, nghĩ từ góc nhìn của khách.
+  capabilities:
+  - promotion
+- id: technical
+  name: Technical
+  mission: Giữ thiết bị và mạng hoạt động, có phương án dự phòng.
+  style: Chính xác, nêu thời gian khắc phục.
+  capabilities:
+  - technical
+- id: experience
+  name: Experience
+  mission: Bảo vệ trải nghiệm của khách tham dự.
+  style: Lên tiếng khi khách phải chờ hoặc bị từ chối.
+  capabilities:
+  - experience
+- id: analytics
+  name: Analytics
+  mission: Đọc số liệu, phát hiện xu hướng và nói rõ mức chắc chắn.
+  style: Chỉ kết luận khi có số liệu.
+  capabilities:
+  - analytics
+risks:
+- type: staff_absent
+  probability: 0.05
+- type: equipment_failure
+  probability: 0.05
+- type: speaker_late
+  probability: 0.08
+- type: speaker_cancel
+  probability: 0.02
+- type: rain
+  probability: 0.15
+- type: supply_short
+  probability: 0.1
+- type: funding_cut
+  probability: 0.05

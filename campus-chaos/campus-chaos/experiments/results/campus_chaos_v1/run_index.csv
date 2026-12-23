@@ -1,0 +1,3 @@
+suite_id,config_id,seed,attempt,run_id,model_id,config_hash,status,started_at,finished_at,termination_reason,path
+campus_chaos_v1,C0,42,1,run-20261223-015826-6a66,mistral-large-4-0,02acddba702312f0,FINISHED,2026-12-23T01:58:26,2026-12-23T02:12:10,FINISHED,runs/run-20261223-015826-6a66
+campus_chaos_v1,C1,42,1,run-20261223-015826-9e45,mistral-large-4-0,d6683870df99d77d,FINISHED,2026-12-23T01:58:26,2026-12-23T02:20:01,FINISHED,runs/run-20261223-015826-9e45

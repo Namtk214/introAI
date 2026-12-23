@@ -1,0 +1,41 @@
+run_id,config_id,seed,incident_id,origin,scenario_id,type,target,triggered_sim_s,observed_sim_s,first_response_sim_s,mitigation_sim_s,resolved_sim_s,affected_roles,status,parent_ids
+run-20261223-013619-e9d7,C0,42,inc-001,state,,queue_overload,checkin,1210623,1210623,1210623,1210923,1211920,logistics hr experience,resolved,
+run-20261223-013619-e9d7,C0,42,inc-002,state,,queue_overload,lunch,1224333,1224333,1224333,1224513,1225120,logistics hr experience,resolved,
+run-20261223-013619-88e2,C1,42,inc-001,scripted,,staff_absent,vol_02,1209300,1209300,1209300,1209600,1224300,hr logistics,resolved,
+run-20261223-013619-88e2,C1,42,inc-002,state,,queue_overload,checkin,1210623,1210623,1210623,1210923,1211920,logistics hr experience,resolved,inc-001
+run-20261223-013619-88e2,C1,42,inc-003,state,,staff_shortage,lunch,1224000,1224000,1224000,1224300,1224300,hr logistics,resolved,inc-001
+run-20261223-013619-88e2,C1,42,inc-004,state,,queue_overload,lunch,1224297,1224297,1224297,1224477,1225185,logistics hr experience,resolved,inc-001
+run-20261223-013640-1887,C2,42,inc-001,state,,queue_overload,checkin,1210623,1210623,1210623,1210923,1211920,logistics hr experience,resolved,
+run-20261223-013640-1887,C2,42,inc-002,scripted,,equipment_down,projector_a,1218600,1218600,,,1219500,technical program,resolved,
+run-20261223-013640-1887,C2,42,inc-003,state,,queue_overload,lunch,1224180,1224180,1224180,1224360,1225077,logistics hr experience,resolved,
+run-20261223-013641-4e3f,C3,42,inc-001,scripted,,budget_shortfall,budget,608400,608400,,,,finance director marketing,unresolved,
+run-20261223-013641-4e3f,C3,42,inc-002,state,,queue_overload,checkin,1210623,1210623,1210623,1210923,1211920,logistics hr experience,resolved,
+run-20261223-013641-4e3f,C3,42,inc-003,state,,queue_overload,lunch,1224333,1224333,1224333,1224513,1225120,logistics hr experience,resolved,
+run-20261223-013641-4e3f,C3,42,inc-004,state,,budget_shortfall,budget,1238400,1238400,,,,finance director marketing,open,inc-001
+run-20261223-013706-8664,C4,42,inc-001,scripted,,speaker_absent,keynote,1126800,1126800,,,,program marketing director,unresolved,
+run-20261223-013706-8664,C4,42,inc-002,state,,queue_overload,checkin,1210623,1210623,1210623,1210923,1211920,logistics hr experience,resolved,
+run-20261223-013706-8664,C4,42,inc-003,state,,session_delayed,keynote,1213200,1213200,,,,program director,unresolved,inc-001
+run-20261223-013706-8664,C4,42,inc-004,state,,queue_overload,lunch,1224329,1224329,1224329,1224509,1225124,logistics hr experience,resolved,
+run-20261223-013707-bdc8,C5,42,inc-001,scripted,,staff_absent,vol_02,1209300,1209300,,,1224300,hr logistics,resolved,
+run-20261223-013707-bdc8,C5,42,inc-002,state,,staff_shortage,checkin,1209600,1209600,,,,hr logistics,unresolved,inc-001
+run-20261223-013707-bdc8,C5,42,inc-003,state,,queue_overload,checkin,1209631,1209631,,,1214077,logistics hr experience,resolved,inc-001
+run-20261223-013707-bdc8,C5,42,inc-004,state,,staff_shortage,lunch,1224000,1224000,1224000,1224300,1224300,hr logistics,resolved,inc-001
+run-20261223-013707-bdc8,C5,42,inc-005,state,,queue_overload,lunch,1224575,1224575,1224575,1224755,1224979,logistics hr experience,resolved,inc-001
+run-20261223-013728-595d,C6,42,inc-001,scripted,,budget_shortfall,budget,608400,608400,,,,finance director marketing,unresolved,
+run-20261223-013728-595d,C6,42,inc-002,state,,queue_overload,checkin,1210623,1210623,1210623,1210923,1211920,logistics hr experience,resolved,
+run-20261223-013728-595d,C6,42,inc-003,state,,queue_overload,lunch,1224333,1224333,1224333,1224513,1225120,logistics hr experience,resolved,
+run-20261223-013728-595d,C6,42,inc-004,state,,budget_shortfall,budget,1238400,1238400,,,,finance director marketing,open,inc-001
+run-20261223-013729-1ff7,C7,42,inc-001,chaos,scn-001,staff_absent,vol_01,1209900,1209900,1209900,1210200,1224300,hr logistics,resolved,
+run-20261223-013729-1ff7,C7,42,inc-002,state,,staff_shortage,checkin,1209900,1209900,,,1210200,hr logistics,resolved,inc-001
+run-20261223-013729-1ff7,C7,42,inc-003,state,,queue_overload,checkin,1210119,1210119,1210119,1210419,1211819,logistics hr experience,resolved,inc-001
+run-20261223-013729-1ff7,C7,42,inc-004,chaos,scn-002,staff_absent,vol_02,1212600,1212600,1212600,1212900,1224422,hr logistics,resolved,
+run-20261223-013729-1ff7,C7,42,inc-005,state,,staff_shortage,lunch,1224000,1224000,1224000,1224300,1224422,hr logistics,resolved,inc-004
+run-20261223-013729-1ff7,C7,42,inc-006,state,,queue_overload,lunch,1224242,1224242,1224242,1224422,1225502,logistics hr experience,resolved,inc-004
+run-20261223-013751-a889,P1,42,inc-001,chaos,scn-001,staff_absent,vol_01,1209900,1209900,1209900,1210200,1224300,hr logistics,resolved,
+run-20261223-013751-a889,P1,42,inc-002,state,,staff_shortage,checkin,1209900,1209900,,,1210200,hr logistics,resolved,inc-001
+run-20261223-013751-a889,P1,42,inc-003,state,,queue_overload,checkin,1209941,1209941,1209941,1210241,1213815,logistics hr experience,resolved,inc-001
+run-20261223-013751-a889,P1,42,inc-004,chaos,scn-002,staff_absent,vol_02,1212600,1212600,1212600,1212900,1224456,hr logistics,resolved,
+run-20261223-013751-a889,P1,42,inc-005,state,,room_overflow,workshop_b,1217700,1217700,,,,experience logistics,unresolved,
+run-20261223-013751-a889,P1,42,inc-006,state,,staff_shortage,lunch,1224000,1224000,1224000,1224300,1224456,hr logistics,resolved,inc-004
+run-20261223-013751-a889,P1,42,inc-007,state,,queue_overload,lunch,1224276,1224276,1224276,1224456,1226267,logistics hr experience,resolved,inc-004
+run-20261223-013751-a889,P1,42,inc-008,state,,stock_short,lunch,1225053,1225053,,,1227600,logistics finance,resolved,

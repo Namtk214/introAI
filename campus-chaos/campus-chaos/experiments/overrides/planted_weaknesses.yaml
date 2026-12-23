@@ -1,0 +1,10 @@
+activities:
+  checkin: {service_seconds: 60}
+  lunch: {stock: 120}
+  keynote: {skill: stage, staff: [vol_03], staff_needed: 1}
+staff:
+  vol_03: {skills: [checkin, hall, serving, stage]}
+venues:
+  room_b: {capacity: 40}
+equipment:
+  projector_hall: {repair_min: 120}

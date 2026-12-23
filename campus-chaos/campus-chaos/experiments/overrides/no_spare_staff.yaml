@@ -1,0 +1,4 @@
+# Mọi người rảnh buổi sáng đều có ca workshop thật sự cần họ. Không thêm, không bớt ai.
+activities:
+  workshop_a: {staff: [vol_05, vol_07, vol_06, vol_10], staff_needed: 4}
+  workshop_b: {staff: [vol_08, vol_09, vol_11, vol_12], staff_needed: 4}

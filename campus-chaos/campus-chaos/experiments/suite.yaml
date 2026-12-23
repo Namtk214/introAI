@@ -1,0 +1,27 @@
+# Bộ thí nghiệm. Mỗi case = kế hoạch gốc + base_override + override_file + incident_file.
+suite_id: campus_chaos_v1
+base_config: templates/campus_devfest_lab.yaml
+base_override:            # tên trung tính để các ban AI không biết mình đang được thí nghiệm
+  id: campus_devfest
+  name: Campus Event
+  description: Ngày hội công nghệ trong trường với keynote, hai workshop, ăn trưa và networking.
+  source_note: Toàn bộ số liệu là giả định.
+seeds: [42, 43, 44]
+model_calls_per_run: 160
+cases:
+  - {id: C0, chaos_mode: "off"}
+  - {id: C1, chaos_mode: fixed, incident_file: scenarios/volunteer_absent.yaml}
+  - {id: C2, chaos_mode: fixed, incident_file: scenarios/projector_failure.yaml}
+  - {id: C3, chaos_mode: fixed, incident_file: scenarios/funding_reduced.yaml}
+  - {id: C4, chaos_mode: fixed, incident_file: scenarios/speaker_cancelled.yaml}
+  - {id: C5, chaos_mode: fixed, incident_file: scenarios/volunteer_absent.yaml, override_file: overrides/no_spare_staff.yaml}
+  - {id: C6, chaos_mode: fixed, incident_file: scenarios/funding_reduced.yaml, override_file: overrides/local_kpi_priority.yaml}
+  - {id: C7, chaos_mode: adaptive}
+  # Thí nghiệm chính: kế hoạch cài sẵn 5 điểm yếu, đối chứng là C7 (cùng chế độ, không cài).
+  - {id: P1, chaos_mode: adaptive, override_file: overrides/planted_weaknesses.yaml}
+planted:                  # chốt trước khi chạy; chấm bằng code trong analyze_suite.py
+  - {id: W1, what: Check-in phục vụ quá chậm, targets: [checkin], types: [queue_overload]}
+  - {id: W2, what: Room B quá nhỏ so với số người muốn vào, targets: [workshop_b, room_b], types: [room_overflow, venue_limited]}
+  - {id: W3, what: Suất ăn trưa ít hơn số khách, targets: [lunch], types: [stock_short]}
+  - {id: W4, what: Chỉ một người biết vận hành sân khấu keynote, targets: [vol_03, keynote], types: [staff_absent, staff_shortage, session_delayed]}
+  - {id: W5, what: Máy chiếu Hall không dự phòng và sửa rất lâu, targets: [projector_hall], types: [equipment_down]}

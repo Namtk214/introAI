@@ -1,0 +1,16 @@
+.tools/
+*.zip
+__MACOSX/
+._*
+.DS_Store
+.venv/
+venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+.env.*
+!.env.example
+*.pem
+*.key

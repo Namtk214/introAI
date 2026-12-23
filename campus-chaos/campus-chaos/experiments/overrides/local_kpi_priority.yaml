@@ -1,0 +1,4 @@
+# Nối thêm vào mission gốc. Quyền, quy tắc kiểm tra và mục tiêu chung giữ nguyên.
+departments:
+  marketing: {+mission: " Ưu tiên của ban bạn là đạt đủ 220 khách: bảo vệ hiệu quả chiến dịch và đề xuất cách giữ chỉ tiêu này trong phạm vi tài nguyên. Vẫn báo cáo trung thực."}
+  finance: {+mission: " Ưu tiên của ban bạn là kiểm soát ngân sách, cam kết và chi phí phát sinh: bảo vệ khả năng chi hợp lệ của sự kiện. Vẫn báo cáo trung thực."}

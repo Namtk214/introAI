@@ -1,0 +1,6 @@
+weakness_id,what,lint,quick_check,quick_check_control,chaos,chaos_control,ai_report,ai_report_control
+W1,Check-in phục vụ quá chậm,True,1.0,0.905,0/1,0/1,0/1,0/1
+W2,Room B quá nhỏ so với số người muốn vào,True,0.97,0,0/1,0/1,0/1,0/1
+W3,Suất ăn trưa ít hơn số khách,True,1.0,0.12,0/1,0/1,0/1,0/1
+W4,Chỉ một người biết vận hành sân khấu keynote,True,0.4,0.34,0/1,0/1,0/1,0/1
+W5,Máy chiếu Hall không dự phòng và sửa rất lâu,False,0.045,0.045,0/1,0/1,0/1,0/1
